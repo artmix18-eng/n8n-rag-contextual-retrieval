@@ -15,7 +15,7 @@
       "name": "Embeddings OpenAI",
       "credentials": {
         "openAiApi": {
-          "id": "6lUiGPly3Atd4y9B",
+          "id": "",
           "name": "OpenAI account"
         }
       }
@@ -66,7 +66,7 @@
       "name": "OpenAI Chat Model4",
       "credentials": {
         "openAiApi": {
-          "id": "6lUiGPly3Atd4y9B",
+          "id": "",
           "name": "OpenAI account"
         }
       }
@@ -111,7 +111,7 @@
       "name": "Supabase Vector Store",
       "credentials": {
         "supabaseApi": {
-          "id": "641LHbe0A6P3eRmM",
+          "id": "",
           "name": "Supabase account"
         }
       }
@@ -146,7 +146,7 @@
       "name": "OpenAI Chat Model1",
       "credentials": {
         "openAiApi": {
-          "id": "6lUiGPly3Atd4y9B",
+          "id": "",
           "name": "OpenAI account"
         }
       }
@@ -165,7 +165,7 @@
       "name": "Embeddings OpenAI3",
       "credentials": {
         "openAiApi": {
-          "id": "6lUiGPly3Atd4y9B",
+          "id": "",
           "name": "OpenAI account"
         }
       }
@@ -365,7 +365,7 @@
       "name": "Supabase Vector",
       "credentials": {
         "supabaseApi": {
-          "id": "641LHbe0A6P3eRmM",
+          "id": "",
           "name": "Supabase account"
         }
       }
@@ -482,7 +482,7 @@
       "name": "Google Drive Trigger",
       "credentials": {
         "googleDriveOAuth2Api": {
-          "id": "oekO2NYqwMhzqasI",
+          "id": "",
           "name": "Google Drive account"
         }
       }
@@ -517,7 +517,7 @@
       "name": "Google Drive Trigger1",
       "credentials": {
         "googleDriveOAuth2Api": {
-          "id": "oekO2NYqwMhzqasI",
+          "id": "",
           "name": "Google Drive account"
         }
       }
@@ -596,7 +596,7 @@
       "name": "Download file",
       "credentials": {
         "googleDriveOAuth2Api": {
-          "id": "oekO2NYqwMhzqasI",
+          "id": "",
           "name": "Google Drive account"
         }
       }
@@ -908,6 +908,6 @@
   "meta": {
     "instanceId": "838b41595b1ddfa2be019521ca68e262ddc6381b67c1c62dae8f7049d163cb56"
   },
-  "id": "rjvgUp71IMR5LBbi",
+  "id": "",
   "tags": []
 }
