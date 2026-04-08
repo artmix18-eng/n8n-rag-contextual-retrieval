@@ -2,6 +2,8 @@
 
 An n8n workflow implementing **Contextual Retrieval** — an advanced RAG technique that improves document chunk retrieval accuracy by enriching each chunk with its surrounding context before embedding.
 
+![Workflow Preview](workflow-preview.png)
+
 ## What it does
 
 This workflow handles two things:
